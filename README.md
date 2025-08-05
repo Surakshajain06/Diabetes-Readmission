@@ -86,4 +86,3 @@ Examples: metformin, glipizide, insulin, pioglitazone, etc.
 * NO: Not readmitted
 * >30: Readmitted after more than 30 days
 * <30: Readmitted within 30 days (considered critical in healthcare ML)
-<!-- This was good -->
